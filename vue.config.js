@@ -7,7 +7,7 @@ module.exports = defineConfig({
     // optimization: {
     //   splitChunks: {
     //     chunks: "all",
-    //   },
+    //   },    
     // },
   }, 
 });
